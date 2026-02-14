@@ -9,7 +9,7 @@ def palind(r):
         e-=1
     return True
 
-r=(1,2,3,4,4,3,2,1)
+r=(1,2,3,4,4,3,2,5)
 
 if palind(r):
     print("IT IS A FLIP FLOP")
